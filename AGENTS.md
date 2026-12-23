@@ -5,7 +5,7 @@
 - **Package**: `dsh-astra` (npm)
 - **Type**: dsh-TUI ecosystem plugin (Cordis runtime plugin)
 - **Language**: TypeScript, ESM only
-- **License**: MIT
+- **License**: MITNC-1.0
 - **Node**: `^22.19 || >=24`
 
 ## Branches

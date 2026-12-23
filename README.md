@@ -15,7 +15,7 @@ the starfield core.
 
 <p align="center">
   <img alt="npm" src="https://img.shields.io/npm/v/dsh-astra?style=flat-square&color=4b6fff">
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-263146?style=flat-square">
+  <img alt="license" src="https://img.shields.io/badge/license-MITNC--1.0-263146?style=flat-square">
   <img alt="status" src="https://img.shields.io/badge/status-experimental-7da1de?style=flat-square">
 </p>
 
@@ -175,4 +175,4 @@ pnpm test
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.0 — see [LICENSE](LICENSE).

@@ -69,14 +69,6 @@ type AstraRenderSurface =
 
 参考：[OpenCode Plugins](https://opencode.ai/v2/docs/cli/plugins)
 
-### Claude Code
-
-- [ ] 评估插件、hooks 和外部终端覆盖层三种方式。
-- [ ] 如果宿主不开放嵌入式 TUI 区域，提供独立 overlay 模式。
-- [ ] 明确区分“事件驱动状态同步”和“直接渲染到 Claude 输入界面”。
-
-参考：[Claude Code Plugins](https://claude.com/blog/claude-code-plugins)
-
 ### Codex CLI
 
 - [ ] 评估官方插件、配置、hooks 或 app-server 能力。
